@@ -1,0 +1,21 @@
+# Visual Studio temporary and build files
+.vs/
+Project1/x64/
+Project1/Debug/
+Project1/Release/
+Project1/Project1/x64/
+Project1/Project1/Debug/
+Project1/Project1/Release/
+*.user
+*.suo
+*.pdb
+*.ipdb
+*.iobj
+*.ilk
+*.exe
+*.tlog
+*.log
+*.lastbuildstate
+
+# Do NOT ignore 3D models (*.obj) in FastGamer/
+!FastGamer/*.obj
